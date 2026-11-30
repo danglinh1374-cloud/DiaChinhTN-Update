@@ -1,0 +1,3 @@
+1.6.9
+Cap nhat form Gioi thieu DiaChinhTN.
+De nhan logo Tay Ninh moi, dung bo cai 1.6.9 hoac chep hai file logo kem theo.
