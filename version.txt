@@ -1,3 +1,4 @@
 1.6.9
-Cap nhat form Gioi thieu DiaChinhTN.
-De nhan logo Tay Ninh moi, dung bo cai 1.6.9 hoac chep hai file logo kem theo.
+Cap nhat Public khong can key GitHub.
+Giu logo moi va them chuc nang gan dien tich tu nhan vao CSDL.
+Khoi phuc bo phat hien loi Kiem tra vung thua dung ban 1.6.3.
