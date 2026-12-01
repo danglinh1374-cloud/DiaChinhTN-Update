@@ -1,4 +1,5 @@
-1.6.9
-Cap nhat Public khong can key GitHub.
-Giu logo moi va them chuc nang gan dien tich tu nhan vao CSDL.
-Khoi phuc bo phat hien loi Kiem tra vung thua dung ban 1.6.3.
+2.0
+Giu logo moi va chuc nang gan dien tich.
+Kiem tra vung thua tu dong kiem tra trung so thua; mac dinh tich kiem theo cell N_THUA.
+Giu kiem tra vung trong; khong hien loi cell N_THUA nam ngoai moi vung trong danh sach chinh.
+Khong kem kiem tra bang phan lop chuan giao nop da huy.
