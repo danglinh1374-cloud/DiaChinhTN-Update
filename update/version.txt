@@ -1,4 +1,5 @@
-2.1
+2.1.1
+Dua Kiem tra vung thua len thanh menu chinh ngay sau Ban do; bo muc cu trong Tien ich.
 Sua khung trich luc bi lech khi doi ban ve; dia danh ngay thang theo xa/phuong ho so.
 Bo sung kiem tra ma loai dat ghep, vi du ODT+COC.
 Kiem tra trung so thua giua cac vung; gop cell va text cung thua, tranh doc nham metadata lop 53.
