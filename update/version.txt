@@ -1,9 +1,6 @@
-2.1.1
-Dua Kiem tra vung thua len thanh menu chinh ngay sau Ban do; bo muc cu trong Tien ich.
-Sua khung trich luc bi lech khi doi ban ve; dia danh ngay thang theo xa/phuong ho so.
-Bo sung kiem tra ma loai dat ghep, vi du ODT+COC.
-Kiem tra trung so thua giua cac vung; gop cell va text cung thua, tranh doc nham metadata lop 53.
-Phat hien thieu loai dat khi o nhan chua so dien tich.
-Bo canh bao vung nhieu cell N_THUA va so luong text trong cell.
-NOI DUNG CAN DOI CHIEU: lech dien tich nhan va hinh hoc tren 2.0 m2; co so thua, so lieu va vi tri.
-Giu logo moi, gan dien tich va cac chuc nang hien co.
+2.1.2
+Kiem nhan thua cell N_THUA va nhan da pha khoi; chi bao khi thuc su thieu thong tin.
+Mac dinh tich Kiem nhan thua (cell N_THUA / nhan da pha khoi).
+Canh bao nhan vuot ranh; bo qua nhan chi cham hoac nam sat ranh.
+Sua khung chu xoay: loai khoang dem font gay canh bao sai; bam dong loi de zoom toi thua.
+Giu cac chuc nang, logo va huong dan su dung hien co.
