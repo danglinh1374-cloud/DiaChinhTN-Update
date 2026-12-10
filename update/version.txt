@@ -1,6 +1,7 @@
-2.1.2
-Kiem nhan thua cell N_THUA va nhan da pha khoi; chi bao khi thuc su thieu thong tin.
-Mac dinh tich Kiem nhan thua (cell N_THUA / nhan da pha khoi).
-Canh bao nhan vuot ranh; bo qua nhan chi cham hoac nam sat ranh.
-Sua khung chu xoay: loai khoang dem font gay canh bao sai; bam dong loi de zoom toi thua.
-Giu cac chuc nang, logo va huong dan su dung hien co.
+2.1.3
+Sửa lỗi Overflow khi ranh có tọa độ NaN; báo rõ ID, level và vị trí còn đọc được.
+Tiếp tục kiểm tra ranh hợp lệ; cảnh báo kết quả dựng vùng cần đối chiếu nếu có ranh hỏng.
+Bỏ dòng mô tả miễn phí trong Giới thiệu, thu gọn bố cục và sửa lỗi biên dịch ThemNen.
+Mặc định kiểm nhãn thửa trong cell N_THUA và nhãn đã phá khối.
+Chỉ cảnh báo nhãn vượt ranh, bỏ qua nhãn sát/chạm ranh; loại khoảng đệm font gây báo sai.
+Cập nhật từ kho Public DiaChinhTN-Update, không cần key GitHub.
