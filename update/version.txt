@@ -1,7 +1,6 @@
-2.1.3
-Sửa lỗi Overflow khi ranh có tọa độ NaN; báo rõ ID, level và vị trí còn đọc được.
-Tiếp tục kiểm tra ranh hợp lệ; cảnh báo kết quả dựng vùng cần đối chiếu nếu có ranh hỏng.
-Bỏ dòng mô tả miễn phí trong Giới thiệu, thu gọn bố cục và sửa lỗi biên dịch ThemNen.
-Mặc định kiểm nhãn thửa trong cell N_THUA và nhãn đã phá khối.
-Chỉ cảnh báo nhãn vượt ranh, bỏ qua nhãn sát/chạm ranh; loại khoảng đệm font gây báo sai.
-Cập nhật từ kho Public DiaChinhTN-Update, không cần key GitHub.
+2.1.7
+Trích lục tự động thử lần lượt tỷ lệ 1:500, 1:1000 và 1:2000, chọn mức vừa ô sơ đồ với lề 10%.
+Tính hộp bao theo đỉnh thửa và râu cần vẽ. Có thể xoay sơ đồ và mũi tên Bắc khi mẫu hỗ trợ.
+Giữ nguyên chiều dài cạnh trong DGN. Mép đường, mương và chữ không làm tăng mẫu số tỷ lệ.
+Ghi log kích thước thửa, ô sơ đồ và lý do chọn hoặc loại từng tỷ lệ.
+Kiểm tra tờ DC39: thửa 1.766,0 m² chọn 1:2000; đủ 7 cạnh. Kiểm tra DC20: đủ 4/6/3 râu.
