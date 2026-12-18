@@ -1,6 +1,4 @@
-2.1.7
-Trích lục tự động thử lần lượt tỷ lệ 1:500, 1:1000 và 1:2000, chọn mức vừa ô sơ đồ với lề 10%.
-Tính hộp bao theo đỉnh thửa và râu cần vẽ. Có thể xoay sơ đồ và mũi tên Bắc khi mẫu hỗ trợ.
-Giữ nguyên chiều dài cạnh trong DGN. Mép đường, mương và chữ không làm tăng mẫu số tỷ lệ.
-Ghi log kích thước thửa, ô sơ đồ và lý do chọn hoặc loại từng tỷ lệ.
-Kiểm tra tờ DC39: thửa 1.766,0 m² chọn 1:2000; đủ 7 cạnh. Kiểm tra DC20: đủ 4/6/3 râu.
+3.1
+Gợi ý xã/phường khi gõ không dấu theo tỉnh đang chọn trong Thiết lập đơn vị hành chính và Trích lục.
+Cuộn danh sách gợi ý bằng bánh xe chuột.
+Nút xổ xã/phường có nền xám, viền nổi và tam giác đen hướng xuống theo kiểu nút Tỉnh/Thành phố.
