@@ -1,4 +1,5 @@
-3.1
-Gợi ý xã/phường khi gõ không dấu theo tỉnh đang chọn trong Thiết lập đơn vị hành chính và Trích lục.
-Cuộn danh sách gợi ý bằng bánh xe chuột.
-Nút xổ xã/phường có nền xám, viền nổi và tam giác đen hướng xuống theo kiểu nút Tỉnh/Thành phố.
+3.2
+Trích lục dùng chuột phải (Reset) để lấy khung cắt tự động.
+Chỉ giữ trang trích lục chính khi bảng tọa độ đủ chỗ. Râu và đường tiếp giáp được cắt theo khung.
+Ghi kích thước cạnh rất ngắn bằng đường dẫn. Giữ nguyên các điểm ranh.
+Đọc số thửa liền kề theo level 13, kể cả chữ trong cell N_THUA khác thứ tự.
