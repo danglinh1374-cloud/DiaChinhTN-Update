@@ -1,5 +1,9 @@
-3.2
-Trích lục dùng chuột phải (Reset) để lấy khung cắt tự động.
-Chỉ giữ trang trích lục chính khi bảng tọa độ đủ chỗ. Râu và đường tiếp giáp được cắt theo khung.
-Ghi kích thước cạnh rất ngắn bằng đường dẫn. Giữ nguyên các điểm ranh.
-Đọc số thửa liền kề theo level 13, kể cả chữ trong cell N_THUA khác thứ tự.
+3.4
+Trích lục hiện ngay trên tờ bản đồ đang mở, không xuất ra tệp riêng. Khi cần tệp riêng thì bấm Lưu file hồ sơ.
+Không còn hộp cảnh báo lộ giới quy hoạch khi trích lục.
+Nút Xóa chỉ xóa phần do trích lục, tách thửa, hợp thửa vẽ ra từ bản 3.4. Chữ gốc và ranh cũ lưu ở Level 60 được giữ lại. Tờ vẽ bằng bản cũ cần xóa tay.
+Trích lục: vẽ lộ giới quy hoạch, ghi diện tích trong lộ giới và khoảng cách tới tim đường khi bản đồ có tim đường.
+Trích lục: cắt đuôi ranh ngoài thửa còn tối đa 15 m. Đọc được số thửa kề khi số nằm ở level khác level 13.
+Lưu file hồ sơ báo số phần tử đã chép và level bị thiếu.
+Kiểm tra vùng thửa: dấu / ở level 13 không còn tính là số thửa. Số trong bảng ghi chú các thửa đất nhỏ không báo trùng với số trên tờ.
+Tách thửa, hợp thửa: sơ đồ vẽ thêm mép đường kéo dài hai bên thửa, hình không đè lên dòng chú thích của mẫu. Diện tích thửa gốc khi tách theo ranh có sẵn bằng tổng các thửa.
