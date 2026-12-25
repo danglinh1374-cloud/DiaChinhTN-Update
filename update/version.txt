@@ -1,4 +1,5 @@
-3.6
+3.7
+Trích lục: bỏ nét dẫn ở chữ kích thước của cạnh rất ngắn, nhìn giống râu thửa dư. Chữ đặt gần cạnh, hết chỗ thì chỉ ghi trong bảng kích thước.
 Kiểm tra vùng thửa: chỉ xét nhãn ở các lớp đã nhập (số thửa, loại đất, diện tích). Nhãn ở lớp khác không tạo cảnh báo.
 Trích lục: lấy tim đường, nét QH đất giao thông và ranh đất hoặc mương bên kia tim đường khi bản đồ có sẵn. Không tự vẽ thêm nét.
 Trích lục: ghi diện tích riêng cho phần trong LGQH và phần QH đất giao thông. Nhận được tim đường nằm ở level 22 (kiểu nét 4).
